@@ -52,22 +52,20 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/TB3710F/proprietary/etc/firmware/mt6627/mt6627_fm_v5_coeff.bin:system/etc/firmware/mt6627/mt6627_fm_v5_coeff.bin \
     vendor/lenovo/TB3710F/proprietary/etc/firmware/mt6627/mt6627_fm_v5_patch.bin:system/etc/firmware/mt6627/mt6627_fm_v5_patch.bin \
     vendor/lenovo/TB3710F/proprietary/etc/fmr/mt6627_fm_cust.cfg:system/etc/fmr/mt6627_fm_cust.cfg \
-    vendor/lenovo/TB3710F/proprietary/lib/egl/libEGL_mali.so:system/lib/egl/libEGL_mali.so \
-    vendor/lenovo/TB3710F/proprietary/lib/egl/libGLESv1_CM_mali.so:system/lib/egl/libGLESv1_CM_mali.so \
-    vendor/lenovo/TB3710F/proprietary/lib/egl/libGLESv2_mali.so:system/lib/egl/libGLESv2_mali.so \
+    vendor/lenovo/TB3710F/proprietary/lib/egl/egl.cfg:system/lib/egl/egl.cfg \
+    vendor/lenovo/TB3710F/proprietary/lib/egl/libGLES_mali.so:system/lib/egl/libGLES_mali.so \
     vendor/lenovo/TB3710F/proprietary/lib/hw/audio.primary.mt8127.so:system/lib/hw/audio.primary.mt8127.so \
     vendor/lenovo/TB3710F/proprietary/lib/hw/camera.mt8127.so:system/lib/hw/camera.mt8127.so \
     vendor/lenovo/TB3710F/proprietary/lib/hw/gps.default.so:system/lib/hw/gps.default.so \
     vendor/lenovo/TB3710F/proprietary/lib/hw/gralloc.mt8127.so:system/lib/hw/gralloc.mt8127.so \
     vendor/lenovo/TB3710F/proprietary/lib/hw/hwcomposer.mt8127.so:system/lib/hw/hwcomposer.mt8127.so \
     vendor/lenovo/TB3710F/proprietary/lib/hw/lights.default.so:system/lib/hw/lights.default.so \
-    vendor/lenovo/TB3710F/proprietary/lib/hw/sensors.mt8127.so:system/lib/hw/sensors.mt8127.so \
+    vendor/lenovo/TB3710F/proprietary/lib/libsensors.mt8127.so:system/lib/libsensors.mt8127.so \
     vendor/lenovo/TB3710F/proprietary/lib/lib3a.so:system/lib/lib3a.so \
     vendor/lenovo/TB3710F/proprietary/lib/libBnMtkCodec.so:system/lib/libBnMtkCodec.so \
     vendor/lenovo/TB3710F/proprietary/lib/libGdmaScalerPipe.so:system/lib/libGdmaScalerPipe.so \
     vendor/lenovo/TB3710F/proprietary/lib/libJpgDecPipe.so:system/lib/libJpgDecPipe.so \
     vendor/lenovo/TB3710F/proprietary/lib/libJpgEncPipe.so:system/lib/libJpgEncPipe.so \
-    vendor/lenovo/TB3710F/proprietary/lib/libMali.so:system/lib/libMali.so \
     vendor/lenovo/TB3710F/proprietary/lib/libSwJpgCodec.so:system/lib/libSwJpgCodec.so \
     vendor/lenovo/TB3710F/proprietary/lib/lib_uree_mtk_crypto.so:system/lib/lib_uree_mtk_crypto.so \
     vendor/lenovo/TB3710F/proprietary/lib/lib_uree_mtk_video_secure_al.so:system/lib/lib_uree_mtk_video_secure_al.so \
@@ -116,6 +114,7 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/TB3710F/proprietary/lib/libfmmt6620.so:system/lib/libfmmt6620.so \
     vendor/lenovo/TB3710F/proprietary/lib/libfmmt6627.so:system/lib/libfmmt6627.so \
     vendor/lenovo/TB3710F/proprietary/lib/libfmmt6628.so:system/lib/libfmmt6628.so \
+    vendor/lenovo/TB3710F/proprietary/lib/libgpu_aux.so:system/lib/libgpu_aux.so \
     vendor/lenovo/TB3710F/proprietary/lib/libgralloc_extra.so:system/lib/libgralloc_extra.so \
     vendor/lenovo/TB3710F/proprietary/lib/libgui_ext.so:system/lib/libgui_ext.so \
     vendor/lenovo/TB3710F/proprietary/lib/libhwm.so:system/lib/libhwm.so \
